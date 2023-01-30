@@ -1,3 +1,6 @@
+This is a quick glossary of some terms that are commonly used in the server, some of which might not be obvious to newcomers. 
+
+
 Tags:
 <br> Jargon: a term that's roughly server-specific, or adopted from another close discord.
 <br> Scottism: a term coined by Scott Alexander, or used by him in a specific way.
@@ -17,7 +20,7 @@ Topics or patterns of discussion that infest posters' brains and turn them into 
 **Ingroup|Outgroup|Fargroup**
 <br> *Scottism*
 
-From [the same Scott post](https://slatestarcodex.com/2014/09/30/i-can-tolerate-anything-except-the-outgroup/) as "Blue Tribe|Red Tribe". Not unique, but used generally to describe "us vs them" dynamics under a specific theoretical framework. Outgroup is distinguished from *fargroup*, which is seen as other in a foreign way, opposed to the "intimate hatred" one has for "the outgroup". Often played up for humor.
+From [the same Scott post](https://slatestarcodex.com/2014/09/30/i-can-tolerate-anything-except-the-outgroup/) as "Blue Tribe|Red Tribe". Not unique, but used generally to describe "us vs them" dynamics under a specific theoretical framework. Outgroup is distinguished from *fargroup*, which is seen as other in a foreign way, opposed to the "intimate hatred" one has for the more familiar "outgroup". Often played up for humor.
 
 **More heat than light**
 <br> *Norms*

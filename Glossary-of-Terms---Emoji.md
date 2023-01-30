@@ -4,13 +4,13 @@ A glossary of server custom emoji, as well as particular uses certain emoji have
 
 A dictionary can never quite capture the full connotations of a given term, but this should serve new users well as a quick introduction.
 
-🗞️ - :newspaper2: - Used to "swat another poster with a newspaper". A kind of nudge for when a user is being antisocial or acting against the server norms.<br>
-♻️ - :recycle: - Used to point out that something has been posted before, often a meme or news link.<br>
-🧩 - :jigsaw: - Used to allude to autism and behavior associated with autism.<br>
-🦈 - :shark: - "Same", i.e. "Me too". Often humorous. From the Japanese word for "shark", spoken as *sa-me*.<br>
-💭 - :thought_balloon: - "This post is making me think". A more obviously non-ironic alternative to 🤔.<br>
-🥚 - :egg: - Has an untranslatable, secret meaning that refers to a matter of psychic warfare between two server users.<br>
-🌲 - :evergreen_tree: - See above, but for a single user.<br>
+🗞️ - newspaper2 - Used to "swat another poster with a newspaper". A kind of nudge for when a user is being antisocial or acting against the server norms.<br>
+♻️ - recycle - Used to point out that something has been posted before, often a meme or news link.<br>
+🧩 - jigsaw - Used to allude to autism and behavior associated with autism.<br>
+🦈 - shark - "Same", i.e. "Me too". Often humorous. From the Japanese word for "shark", spoken as *sa-me*.<br>
+💭 - thought_balloon - "This post is making me think". A more obviously non-ironic alternative to 🤔.<br>
+🥚 - egg - Has an untranslatable, secret meaning that refers to a matter of psychic warfare between two server users.<br>
+🌲 - evergreen_tree - See above, but for a single user.<br>
 
  - :berk: - Used to chuckle, giggle, or lightly laugh at a post, mostly amicably.
  - :berkalid: - "It's funny *and* it's true".

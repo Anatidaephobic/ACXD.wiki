@@ -9,7 +9,7 @@ A dictionary can never quite capture the full connotations of a given term, but 
 🧩 - jigsaw - Used to allude to autism and behavior associated with autism.<br>
 🦈 - shark - "Same", i.e. "Me too". Often humorous. From the Japanese word for "shark", spoken as *sa-me*.<br>
 💭 - thought_balloon - "This post is making me think". A more obviously non-ironic alternative to 🤔.<br>
-🥚 - egg - Has an untranslatable, secret meaning that refers to a matter of psychic warfare between two server users. Occasionally means the other thing. <br>
+🥚 - egg - Has an untranslatable, secret meaning that refers to a matter of psychic warfare between two server users. Occasionally means [the other thing.](https://knowyourmeme.com/memes/egg-transgender) <br>
 🌲 - evergreen_tree - See above, but for a single user.<br>
 
 ![](https://cdn.discordapp.com/emojis/685310960222601226.webp?size=22&quality=lossless) - :berk: - Used to chuckle, giggle, or lightly laugh at a post, mostly amicably.<br>

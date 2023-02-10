@@ -31,29 +31,29 @@ A dictionary can never quite capture the full connotations of a given term, but 
 ![](https://cdn.discordapp.com/emojis/625124939476893696.webp?size=22&quality=lossless) - :doubt: - "I have my doubts as to whether this is true, can you back it up?"<br>
 ![](https://cdn.discordapp.com/emojis/769609487739912193.webp?size=22&quality=lossless) - :basedsmoke: - "Hell yeah, brother. Based". Often ironic.<br>
 ![](https://cdn.discordapp.com/emojis/718240341932900453.webp?size=22&quality=lossless) - :based: - See above. Slightly less often ironic.<br>
- - :worry: - Used to express fear and concern. Humorous.<br>
- - :monkas: - See above.<br>
- - :smug: - Used to express and/or indicate smugness, often performative and humorous.<br>
- - :smug_arms_crossed: - See above.<br>
- - :smalid: - "You're smug as hell, but you're not wrong."<br>
- - :POGGERS: - "That's cool as heck". Sometimes ironic.<br>
- - :blobcat: - Feels: cute, moe, soft, tender. Generally positive, occasionally ironic.<br>
- - :tbu: - "This But Unironically", i.e., "what you said, but, like, *actually*." Sometimes itself used ironically.<br>
- - :sickos: - "HAHA, YES". Expresses perverse enjoyment that something is happening. [Origin](https://i.kym-cdn.com/photos/images/original/001/946/549/87d.jpg).<br>
- - :LETSFUCKINGGOOOOOOOOO: - "HELL YEAH DO IT" or "HELL YEAH LET'S DO THIS".<br>
- - :withered: - Expresses the husked-out sensation of being ground down by the reality of life.<br>
- - :yesyes: - Ironic agreement with something absurd.<br>
- - :question_dog: - "I don't understand this post".<br>
- - :what: - See above, but more aggressive--"what are you talking about".<br>
- - :pika_surprise: - Open-mouthed surprise, especially towards things that aren't surprising at all.<br>
- - :ghost_hug: - "Have a hug, if you want one".<br>
- - :porquenolosdos: - "Why not both?"<br>
- - :utilon: - "I appreciate that you've posted this, it was useful to me".<br>
- - :bonk: - "You are being horny", with an implication of "stop being horny".<br>
- - :angerycry: - Expresses (always ironically) angry dejection.<br>
- - :thunk: - "That sounds stupid."<br>
- - :happythunk: - "That's nice to think about." Connotes far-fetchedness.<br>
- - :truebutyikes: - Formerly :marge:. ["It's true, but you shouldn't say it!"](https://www.youtube.com/watch?v=fBCcM6GVLOU)<br>
- - :calvin_dad: - <br>![](https://i.redd.it/5ihof0nry4b81.jpg)<br>
- - :scott: - References Scott Alexander. You know, the guy who writes Astral Codex Ten. That guy.<br>
- - :delet: - "For the love of god please never make a post as cursed as this again". Exaggerated on purpose.<br>
+![](https://cdn.discordapp.com/emojis/789966227400818698.webp?size=22&quality=lossless) - :worry: - Used to express fear and concern. Humorous.<br>
+![](https://cdn.discordapp.com/emojis/669325882019676171.webp?size=22&quality=lossless) - :monkas: - See above.<br>
+![](https://cdn.discordapp.com/emojis/372408645876449280.webp?size=22&quality=lossless) - :smug: - Used to express and/or indicate smugness, often performative and humorous.<br>
+![](https://cdn.discordapp.com/emojis/724682714615119882.webp?size=22&quality=lossless) - :smug_arms_crossed: - See above.<br>
+![](https://cdn.discordapp.com/emojis/597858235290222592.webp?size=22&quality=lossless) - :smalid: - "You're smug as hell, but you're not wrong."<br>
+![](https://cdn.discordapp.com/emojis/789978927393144873.webp?size=22&quality=lossless) - :POGGERS: - "That's cool as heck". Sometimes ironic.<br>
+![](https://cdn.discordapp.com/emojis/879862767270641665.webp?size=22&quality=lossless) - :blobcat: - Feels: cute, moe, soft, tender. Generally positive, occasionally ironic.<br>
+![](https://cdn.discordapp.com/emojis/675811433270870036.webp?size=22&quality=lossless) - :tbu: - "This But Unironically", i.e., "what you said, but, like, *actually*." Sometimes itself used ironically.<br>
+![](https://cdn.discordapp.com/emojis/1066027412359479336.webp?size=22&quality=lossless) - :sickos: - "HAHA, YES". Expresses perverse enjoyment that something is happening. [Origin](https://i.kym-cdn.com/photos/images/original/001/946/549/87d.jpg)<br>
+![](https://cdn.discordapp.com/emojis/736378880654442507.webp?size=22&quality=lossless) - :LETSFUCKINGGOOOOOOOOO: - "HELL YEAH DO IT" or "HELL YEAH LET'S DO THIS".<br>
+![](https://cdn.discordapp.com/emojis/850486957980647495.webp?size=22&quality=lossless) - :withered: - Expresses the husked-out sensation of being ground down by the reality of life.<br>
+![](https://cdn.discordapp.com/emojis/918275109511364629.webp?size=22&quality=lossless) - :yesyes: - Ironic agreement with something absurd.<br>
+![](https://cdn.discordapp.com/emojis/383057013694791683.webp?size=22&quality=lossless) - :question_dog: - "I don't understand this post".<br>
+![](https://cdn.discordapp.com/emojis/715612539517403279.webp?size=22&quality=lossless) - :what: - See above, but more aggressive--"what are you talking about".<br>
+![](https://cdn.discordapp.com/emojis/625128182789439492.webp?size=22&quality=lossless) - :pika_surprise: - Open-mouthed surprise, especially towards things that aren't surprising at all. [Origin](https://knowyourmeme.com/memes/surprised-pikachu)<br>
+![](https://cdn.discordapp.com/emojis/550901184932741153.webp?size=22&quality=lossless) - :ghost_hug: - "Have a hug, if you want one".<br>
+![](https://cdn.discordapp.com/emojis/696294216724381726.webp?size=22&quality=lossless) - :porquenolosdos: - "Why not both?"<br>
+![](https://cdn.discordapp.com/emojis/625121177840648205.webp?size=22&quality=lossless) - :utilon: - "I appreciate that you've posted this, it was useful to me".<br>
+![](https://cdn.discordapp.com/emojis/799013673691381821.webp?size=22&quality=lossless) - :bonk: - "You are being horny", with an implication of "stop being horny".<br>
+![](https://cdn.discordapp.com/emojis/773277530487521280.webp?size=22&quality=lossless) - :angerycry: - Expresses (always ironically) angry dejection.<br>
+![](https://cdn.discordapp.com/emojis/715349472170868766.webp?size=22&quality=lossless) - :thunk: - "That sounds stupid."<br>
+![](https://cdn.discordapp.com/emojis/635995701574107158.webp?size=22&quality=lossless) - :happythunk: - "That's nice to think about." Connotes far-fetchedness.<br>
+![](https://cdn.discordapp.com/emojis/717105676001869914.webp?size=22&quality=lossless) - :truebutyikes: - Formerly :marge:. ["It's true, but you shouldn't say it!"](https://www.youtube.com/watch?v=fBCcM6GVLOU)<br>
+![](https://cdn.discordapp.com/emojis/1036705651436556308.webp?size=22&quality=lossless) - :calvin_dad: - <br>![](https://i.redd.it/5ihof0nry4b81.jpg)<br>
+![](https://cdn.discordapp.com/emojis/694952828489302026.webp?size=22&quality=lossless) - :scott: - References Scott Alexander. You know, the guy who writes Astral Codex Ten. That guy.<br>
+![](https://cdn.discordapp.com/emojis/625130912798998538.webp?size=22&quality=lossless) - :delet: - "For the love of god please never make a post as cursed as this again". Exaggerated on purpose.<br>

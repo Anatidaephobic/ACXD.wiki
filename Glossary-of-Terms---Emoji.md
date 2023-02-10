@@ -1,5 +1,3 @@
-[WIP]
-
 A glossary of server custom emoji, as well as particular uses certain emoji have in the server culture, starting with the latter and then in no particular order.
 
 A dictionary can never quite capture the full connotations of a given term, but this should serve new users well as a quick introduction.

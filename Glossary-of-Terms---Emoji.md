@@ -31,7 +31,7 @@ A dictionary can never quite capture the full connotations of a given term, but 
 ![](https://cdn.discordapp.com/emojis/769609487739912193.webp?size=22&quality=lossless) - :basedsmoke: - "Hell yeah, brother. Based". Often ironic.<br>
 ![](https://cdn.discordapp.com/emojis/718240341932900453.webp?size=22&quality=lossless) - :based: - See above. Slightly less often ironic.<br>
 ![](https://cdn.discordapp.com/emojis/789966227400818698.webp?size=22&quality=lossless) - :worry: - Used to express fear and concern. Often humorous.<br>
-![](https://cdn.discordapp.com/emojis/669325882019676171.webp?size=22&quality=lossless) - :monkas: - See above. More humorous.<br>
+![](https://cdn.discordapp.com/emojis/669325882019676171.webp?size=22&quality=lossless) - :monkas: - See above. More humorous, or more intense.<br>
 ![](https://cdn.discordapp.com/emojis/372408645876449280.webp?size=22&quality=lossless) - :smug: - Used to express and/or indicate smugness, often performative and humorous.<br>
 ![](https://cdn.discordapp.com/emojis/724682714615119882.webp?size=22&quality=lossless) - :smug_arms_crossed: - See above.<br>
 ![](https://cdn.discordapp.com/emojis/597858235290222592.webp?size=22&quality=lossless) - :smalid: - "You're smug as hell, but you're not wrong."<br>

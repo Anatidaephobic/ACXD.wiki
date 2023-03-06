@@ -1,3 +1,13 @@
 Welcome to the ACXD wiki!
 
-This is a possibly temporary location for information related to the server. I've seen people do a wide variety of strange things on github that have nothing much to really do with code, and I thought this might be a good idea. It's currently very much under construction. If you want to write anything on it, contact zenbu zenbu zenbu zenbu on discord.
+This is a possibly temporary location for information related to the server. I've seen people do a wide variety of strange things on github that have nothing much to really do with code, and I thought this might be a good idea.
+
+Index:
+<br>
+<br>
+[Glossary of Terms](https://github.com/Anatidaephobic/ACXD/wiki/Glossary-of-Terms)<br>
+Quick, dirty explanations of various terms used in the server, with associated links for better comprehension where appropriate.
+
+
+[Glossary of Terms - Emoji](https://github.com/Anatidaephobic/ACXD/wiki/Glossary-of-Terms---Emoji)<br>
+A glossary of emoji used in the server, to preserve the meaning of old, relatively unused, relatively specific emoji, and to give newcomers a bit of an easier time adapting.

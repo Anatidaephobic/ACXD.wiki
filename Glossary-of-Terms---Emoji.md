@@ -20,6 +20,9 @@ A dictionary can never quite capture the full connotations of a given term, but 
 ![](https://cdn.discordapp.com/emojis/692732505920372817.webp?size=22&quality=lossless) - :agree: - "I second this post", i.e., "I agree with this post as stated".<br>
 ![](https://cdn.discordapp.com/emojis/748283604928561152.webp?size=22&quality=lossless) - :thisup: - See above, but more emphatic, less formal. "You said it best" or "this is what I mean/was typing".<br>
 ![](https://cdn.discordapp.com/emojis/669074450112577556.webp?size=22&quality=lossless) - :thistbh: - See above, but more matter-of-fact and less approving. Traditionally used in arguments.<br>
+![](https://cdn.discordapp.com/emojis/788362017823129600.webp?size=22&quality=lossless) - :yes: - Literally "yes"; "indeed". Straightforwardly clarifies agreement with the thrust of a post.<br>
+![](https://cdn.discordapp.com/emojis/675016252296658958.webp?size=22&quality=lossless) - :gameryes: - See above, but leans closer to the traditional "gamer yes" meme, implying strongly that agreement with the position is unexpected or valiant; implication still sometimes exists with :yes:.<br>
+![](https://cdn.discordapp.com/emojis/788366673844502548.webp?size=22&quality=lossless) - :gamerno: - The negation of :gameryes:. Refusal to agree.<br>
 ![](https://cdn.discordapp.com/emojis/850486992126345280.webp?size=22&quality=lossless) - :wistful: - Used to express fond longing, sometimes semi-ironic.<br>
 ![](https://cdn.discordapp.com/emojis/674593719822843904.webp?size=22&quality=lossless) - :nice: - "Nice". Sometimes ironic. Often used for bad jokes, the number 69, and things that are genuinely kind of cool and good.<br>
 ![](https://cdn.discordapp.com/emojis/715419730298667069.webp?size=22&quality=lossless) - :hap: - Totally non-ironic, innocent happiness, pure gladness.<br>

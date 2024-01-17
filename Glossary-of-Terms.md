@@ -15,7 +15,7 @@ Terms [coined by Scott](https://slatestarcodex.com/2014/09/30/i-can-tolerate-any
 **EV**
 <br>
 
-Expected Value; [a concept in probability theory and economics](https://en.wikipedia.org/wiki/Expected_value). Refers informally to the net expectation of gains and losses from some action. Can be negative (-EV) or positive (+EV), often spelled out as "negative/positive EV".
+Expected Value; [a concept in probability theory and economics](https://en.wikipedia.org/wiki/Expected_value). Refers informally to the net expectation of gains minus losses from some action. Can be negative (-EV) or positive (+EV), often spelled out as "negative/positive EV".
 
 **Fungus**
 <br> *Jargon*, *Humor*

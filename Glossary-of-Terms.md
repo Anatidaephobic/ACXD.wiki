@@ -12,6 +12,11 @@ Tags:
 
 Terms [coined by Scott](https://slatestarcodex.com/2014/09/30/i-can-tolerate-anything-except-the-outgroup/) to describe the "two opposed worlds" of America, not quite reducible to politics, but something more robustly cultural. Educated secular agnostic "everything except country music" liberals vs evangelical, gun-loving, steak-eating SUV drivers.
 
+**EV**
+<br>
+
+Expected Value; [a concept in probability theory and economics](https://en.wikipedia.org/wiki/Expected_value). Refers informally to the net expectation of gains and losses from some action. Can be negative (-EV) or positive (+EV), often spelled out as "negative/positive EV".
+
 **Fungus**
 <br> *Jargon*, *Humor*
 

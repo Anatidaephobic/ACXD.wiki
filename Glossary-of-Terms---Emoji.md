@@ -59,7 +59,7 @@ A dictionary can never quite capture the full connotations of a given term, but 
 ![](https://cdn.discordapp.com/emojis/685929505382334505.webp?size=22&quality=lossless) - :soweary: - A groaning, long-suffering reaction to a post. Rude, but often used when a post runs afoul of norms. Sometimes used when the object of a post, ie, the thing it's talking about, inspires a groan, rather than the post itself.<br>
 ![](https://cdn.discordapp.com/emojis/715349472170868766.webp?size=22&quality=lossless) - :thunk: - "That sounds stupid."<br>
 ![](https://cdn.discordapp.com/emojis/635995701574107158.webp?size=22&quality=lossless) - :happythunk: - "That's nice to think about." Connotes far-fetchedness.<br>
-![](https://cdn.discordapp.com/emojis/717105676001869914.webp?size=22&quality=lossless) - :truebutyikes: - Formerly :marge:. ["It's true, but you shouldn't say it!"](https://www.youtube.com/watch?v=fBCcM6GVLOU)<br>
+![](https://cdn.discordapp.com/emojis/717105676001869914.webp?size=22&quality=lossless) - :marge: - ["It's true, but you shouldn't say it!"](https://www.youtube.com/watch?v=fBCcM6GVLOU)<br>
 ![](https://cdn.discordapp.com/emojis/1036705651436556308.webp?size=22&quality=lossless) - :calvin_dad: - <br>![](https://i.redd.it/5ihof0nry4b81.jpg)<br>
 ![](https://cdn.discordapp.com/emojis/694952828489302026.webp?size=22&quality=lossless) - :scott: - References Scott Alexander. You know, the guy who writes Astral Codex Ten. That guy.<br>
 ![](https://cdn.discordapp.com/emojis/625130912798998538.webp?size=22&quality=lossless) - :delet: - "For the love of god please never make a post as cursed as this again". Exaggerated on purpose.<br>
